@@ -1,0 +1,48 @@
+id,char,type,romanization,hindi_anchor,note,verified
+h01,ㄱ,consonant,g/k,क/ग,unaspirated,false
+h02,ㄴ,consonant,n,न,,false
+h03,ㄷ,consonant,d/t,त/द,"tongue on ridge, not teeth",false
+h04,ㄹ,consonant,r/l,र/ल,"flap between vowels, l at syllable end",false
+h05,ㅁ,consonant,m,म,,false
+h06,ㅂ,consonant,b/p,ब/प,unaspirated,false
+h07,ㅅ,consonant,s,स,sh before ㅣ,false
+h08,ㅇ,consonant,silent / ng,none / ङ,placeholder at syllable start,false
+h09,ㅈ,consonant,j,ज/च,unaspirated,false
+h10,ㅊ,consonant,ch,छ,aspirated,false
+h11,ㅋ,consonant,k,ख,aspirated,false
+h12,ㅌ,consonant,t,थ,aspirated,false
+h13,ㅍ,consonant,p,फ,aspirated,false
+h14,ㅎ,consonant,h,ह,,false
+h15,ㄲ,double,kk,none,"no Hindi equivalent, learn by listening",false
+h16,ㄸ,double,tt,none,"no Hindi equivalent, learn by listening",false
+h17,ㅃ,double,pp,none,"no Hindi equivalent, learn by listening",false
+h18,ㅆ,double,ss,none,"no Hindi equivalent, learn by listening",false
+h19,ㅉ,double,jj,none,"no Hindi equivalent, learn by listening",false
+h20,ㅏ,vowel,a,आ,,false
+h21,ㅑ,vowel,ya,या,,false
+h22,ㅓ,vowel,eo,ऑ (approx),like the o in cot,false
+h23,ㅕ,vowel,yeo,यॉ (approx),,false
+h24,ㅗ,vowel,o,ओ,,false
+h25,ㅛ,vowel,yo,यो,,false
+h26,ㅜ,vowel,u,ऊ (short),,false
+h27,ㅠ,vowel,yu,यू,,false
+h28,ㅡ,vowel,eu,none,lips spread flat,false
+h29,ㅣ,vowel,i,ई,,false
+h30,ㅐ,compound,ae,ऐ (approx),,false
+h31,ㅒ,compound,yae,यै (approx),,false
+h32,ㅔ,compound,e,ए (approx),,false
+h33,ㅖ,compound,ye,ये (approx),,false
+h34,ㅘ,compound,wa,वा (approx),,false
+h35,ㅙ,compound,wae,वै (approx),,false
+h36,ㅚ,compound,oe,वे (approx),,false
+h37,ㅝ,compound,wo,वो (approx),,false
+h38,ㅞ,compound,we,वे (approx),,false
+h39,ㅟ,compound,wi,वी (approx),,false
+h40,ㅢ,compound,ui,उई (approx),,false
+h41,ㄱ ㅋ ㄲ,batchim,k,क,all sound k,false
+h42,ㄴ,batchim,n,न,,false
+h43,ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ,batchim,t,त,all sound t,false
+h44,ㄹ,batchim,l,ल,,false
+h45,ㅁ,batchim,m,म,,false
+h46,ㅂ ㅍ,batchim,p,प,,false
+h47,ㅇ,batchim,ng,ङ,,false

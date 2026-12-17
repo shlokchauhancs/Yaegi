@@ -1,0 +1,15 @@
+id,korean,romanization,english,hindi,pos,unit,unit_name,source,example,example_source,verified
+w001,안녕하세요,annyeonghaseyo,hello,नमस्ते,expr,1,Greetings and expressions,,,,false
+w002,감사합니다,gamsahamnida,thank you,धन्यवाद,expr,1,Greetings and expressions,,,,false
+w003,사람,saram,person,व्यक्ति,n,2,People and places,,,,false
+w004,집,jip,house,घर,n,2,People and places,,,,false
+w005,하나,hana,one,एक,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w006,둘,dul,two,दो,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w007,물,mul,water,पानी,n,4,Everyday nouns,,,,false
+w008,밥,bap,rice,चावल,n,4,Everyday nouns,,,,false
+w009,가다,gada,to go,जाना,v,5,Core verbs (dictionary form),,,,false
+w010,먹다,meokda,to eat,खाना,v,5,Core verbs (dictionary form),,,,false
+w011,좋다,jota,to be good,अच्छा होना,adj,6,Adjectives and question words,,,,false
+w012,뭐,mwo,what,क्या,qw,6,Adjectives and question words,,,,false
+w013,저,jeo,I (humble),मैं,pron,2,People and places,,,,false
+w014,아주,aju,very,बहुत,adv,6,Adjectives and question words,,,,false
