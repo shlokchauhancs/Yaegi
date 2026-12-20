@@ -1,17 +1,38 @@
-"""Temporary Day 0 smoke test: prove the app can read one Sheet cell."""
+"""Yaegi — entry point: login screen."""
 import streamlit as st
-import gspread
+
+from core.auth import AuthError, login
+from core.services import get_store
 
 st.set_page_config(page_title="Yaegi", layout="centered")
-st.title("Yaegi — setup check")
 
-creds = dict(st.secrets["gcp_service_account"])
-client = gspread.service_account_from_dict(creds)
-sheet = client.open_by_key(st.secrets["sheet_id"])
-users = sheet.worksheet("users")
+if "user" not in st.session_state:
+    st.title("Yaegi — Korean from Hindi")
+    st.caption(
+        "Nickname + 4-digit PIN. First visit creates the account. "
+        "Use a throwaway nickname and a PIN you use nowhere else."
+    )
 
-value = users.acell("A1").value
-st.success(f"Connected. users!A1 = {value!r}")
+    with st.form("login"):
+        nick = st.text_input("Nickname", max_chars=20)
+        pin = st.text_input("4-digit PIN", type="password", max_chars=4)
+        submitted = st.form_submit_button("Continue")
 
-if value != "user_id":
-    st.warning("Expected the header 'user_id' in users!A1. Check the headers in Block C.")
+    if submitted:
+        try:
+            user = login(nick, pin, get_store(), st.secrets["pin_salt"])
+        except AuthError as e:
+            st.error(str(e))
+        else:
+            st.session_state["user"] = user
+            st.switch_page("pages/1_Hangul.py")
+    st.stop()
+
+user = st.session_state["user"]
+st.title("Yaegi")
+st.success(f"Signed in as {user.user_id}")
+if st.button("Continue to Hangul →"):
+    st.switch_page("pages/1_Hangul.py")
+if st.button("Sign out"):
+    del st.session_state["user"]
+    st.rerun()
