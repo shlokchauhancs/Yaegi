@@ -72,3 +72,79 @@ class Store:
                     self._users.update_cell(i, headers.index(name) + 1, value)
                 return
         raise KeyError(f"user not found: {user_id}")
+
+        # -- progress -------------------------------------------------------
+
+    def load_progress(self, user_id: str) -> dict:
+        """All progress rows for one user -> {card_id: CardState}."""
+        from datetime import date
+        from core.srs import CardState
+
+        out: dict[str, CardState] = {}
+        for r in self._progress.get_all_records():
+            if str(r.get("user_id", "")).strip() != user_id:
+                continue
+            card_id = str(r.get("card_id", "")).strip()
+            if not card_id:
+                continue
+            try:
+                out[card_id] = CardState(
+                    reps=int(r["reps"]),
+                    interval=int(r["interval"]),
+                    ease=float(r["ease"]),
+                    due=date.fromisoformat(str(r["due"]).strip()[:10]),
+                )
+            except (ValueError, KeyError, TypeError):
+                # One bad row must not crash the app — skip it
+                continue
+        return out
+
+    def save_progress(self, user_id: str, states: dict) -> None:
+        """Batch write: update existing rows in ONE call, append new rows in ONE call."""
+        if not states:
+            return
+
+        all_rows = self._progress.get_all_values()
+        existing: dict[str, int] = {}
+        for i, row in enumerate(all_rows[1:], start=2):
+            if row and row[0].strip() == user_id:
+                existing[row[1].strip()] = i
+
+        now = now_ist_iso()
+        updates = []
+        new_rows = []
+
+        for card_id, state in states.items():
+            if card_id in existing:
+                row_num = existing[card_id]
+                updates.append({
+                    "range": f"C{row_num}:G{row_num}",
+                    "values": [[
+                        str(state.reps),
+                        str(state.interval),
+                        str(state.ease),
+                        state.due.isoformat(),
+                        now,
+                    ]],
+                })
+            else:
+                new_rows.append([
+                    user_id,
+                    card_id,
+                    str(state.reps),
+                    str(state.interval),
+                    str(state.ease),
+                    state.due.isoformat(),
+                    now,
+                ])
+
+        if updates:
+            self._progress.batch_update(updates)
+        if new_rows:
+            self._progress.append_rows(new_rows)
+
+    def append_log(self, rows: list) -> None:
+        """Append log entries: [user_id, card_id, rating, timestamp]."""
+        if not rows:
+            return
+        self._log.append_rows(rows)
