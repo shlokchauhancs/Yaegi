@@ -58,7 +58,7 @@ class Store:
         )
 
     def update_user(self, user_id: str, **fields) -> None:
-        """Update named columns for one user. Used for hangul_passed (Day 6)."""
+        """Update named columns for one user."""
         rows = self._users.get_all_values()
         if not rows:
             raise KeyError(f"user not found: {user_id}")
@@ -73,7 +73,7 @@ class Store:
                 return
         raise KeyError(f"user not found: {user_id}")
 
-        # -- progress -------------------------------------------------------
+    # -- progress -------------------------------------------------------
 
     def load_progress(self, user_id: str) -> dict:
         """All progress rows for one user -> {card_id: CardState}."""
@@ -95,12 +95,11 @@ class Store:
                     due=date.fromisoformat(str(r["due"]).strip()[:10]),
                 )
             except (ValueError, KeyError, TypeError):
-                # One bad row must not crash the app — skip it
                 continue
         return out
 
     def save_progress(self, user_id: str, states: dict) -> None:
-        """Batch write: update existing rows in ONE call, append new rows in ONE call."""
+        """Batch write: update existing in ONE call, append new in ONE call."""
         if not states:
             return
 
@@ -148,3 +147,16 @@ class Store:
         if not rows:
             return
         self._log.append_rows(rows)
+
+    def load_log(self, user_id: str) -> list[dict]:
+        """All log entries for one user -> [{card_id, rating, timestamp}, ...]."""
+        out: list[dict] = []
+        for r in self._log.get_all_records():
+            if str(r.get("user_id", "")).strip() != user_id:
+                continue
+            out.append({
+                "card_id": str(r.get("card_id", "")).strip(),
+                "rating": str(r.get("rating", "")).strip(),
+                "timestamp": str(r.get("timestamp", "")).strip(),
+            })
+        return out
