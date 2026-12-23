@@ -13,3 +13,109 @@ w011,좋다,jota,to be good,अच्छा होना,adj,6,Adjectives and qu
 w012,뭐,mwo,what,क्या,qw,6,Adjectives and question words,,,,false
 w013,저,jeo,I (humble),मैं,pron,2,People and places,,,,false
 w014,아주,aju,very,बहुत,adv,6,Adjectives and question words,,,,false
+w015,안녕히 가세요,annyeonghi gaseyo,goodbye (to someone leaving),अलविदा (जाने वाले से),expr,1,Greetings and expressions,,,,false
+w016,안녕히 계세요,annyeonghi gyeseyo,goodbye (to someone staying),अलविदा (रहने वाले से),expr,1,Greetings and expressions,,,,false
+w017,네,ne,yes,हाँ,expr,1,Greetings and expressions,,,,false
+w018,아니요,aniyo,no,नहीं,expr,1,Greetings and expressions,,,,false
+w019,죄송합니다,joesonghamnida,sorry (formal),क्षमा करें,expr,1,Greetings and expressions,,,,false
+w020,괜찮아요,gwaenchanayo,it's okay,ठीक है,expr,1,Greetings and expressions,,,,false
+w021,실례합니다,sillyehamnida,excuse me,माफ़ कीजिए,expr,1,Greetings and expressions,,,,false
+w022,반갑습니다,bangapseumnida,nice to meet you,आपसे मिलकर अच्छा लगा,expr,1,Greetings and expressions,,,,false
+w023,잘 지내세요?,jal jinaeseyo?,how are you?,आप कैसे हैं?,expr,1,Greetings and expressions,,,,false
+w024,이름,ireum,name,नाम,n,1,Greetings and expressions,,,,false
+w025,처음 뵙겠습니다,cheoeum boepgetseumnida,nice to meet you (first time),पहली बार मिल रहे हैं,expr,1,Greetings and expressions,,,,false
+w026,또 뵙겠습니다,tto boepgetseumnida,see you again,फिर मिलेंगे,expr,1,Greetings and expressions,,,,false
+w027,잘 먹겠습니다,jal meokgetseumnida,said before eating,भोजन शुरू करने से पहले,expr,1,Greetings and expressions,,,,false
+w028,잘 먹었습니다,jal meogeotseumnida,said after eating,भोजन के बाद,expr,1,Greetings and expressions,,,,false
+w029,축하합니다,chukhahamnida,congratulations,बधाई हो,expr,1,Greetings and expressions,,,,false
+w030,여보세요,yeoboseyo,hello (on the phone),हैलो (फ़ोन पर),expr,1,Greetings and expressions,,,,false
+w031,어서 오세요,eoseo oseyo,welcome,स्वागत है,expr,1,Greetings and expressions,,,,false
+w032,잘 가요,jal gayo,go well,ठीक जाइए,expr,1,Greetings and expressions,,,,false
+w033,친구,chingu,friend,दोस्त,n,2,People and places,,,,false
+w034,가족,gajok,family,परिवार,n,2,People and places,,,,false
+w035,어머니,eomeoni,mother,माँ,n,2,People and places,,,,false
+w036,아버지,abeoji,father,पिता,n,2,People and places,,,,false
+w037,형,hyeong,older brother (for male),बड़े भाई (भाई के लिए),n,2,People and places,,,,false
+w038,누나,nuna,older sister (for male),बड़ी बहन (भाई के लिए),n,2,People and places,,,,false
+w039,오빠,oppa,older brother (for female),बड़े भाई (बहन के लिए),n,2,People and places,,,,false
+w040,언니,eonni,older sister (for female),बड़ी बहन (बहन के लिए),n,2,People and places,,,,false
+w041,동생,dongsaeng,younger sibling,छोटा भाई/बहन,n,2,People and places,,,,false
+w042,선생님,seonsaengnim,teacher,शिक्षक,n,2,People and places,,,,false
+w043,학생,haksaeng,student,छात्र,n,2,People and places,,,,false
+w044,의사,uisa,doctor,डॉक्टर,n,2,People and places,,,,false
+w045,학교,hakgyo,school,स्कूल,n,2,People and places,,,,false
+w046,회사,hoesa,company,कंपनी,n,2,People and places,,,,false
+w047,병원,byeongwon,hospital,अस्पताल,n,2,People and places,,,,false
+w048,식당,sikdang,restaurant,रेस्तरां,n,2,People and places,,,,false
+w049,도서관,doseogwan,library,पुस्तकालय,n,2,People and places,,,,false
+w050,셋,set,three,तीन,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w051,넷,net,four,चार,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w052,다섯,daseot,five,पाँच,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w053,여섯,yeoseot,six,छह,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w054,일곱,ilgop,seven,सात,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w055,여덟,yeodeol,eight,आठ,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w056,아홉,ahop,nine,नौ,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w057,열,yeol,ten,दस,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w058,일,il,one (Sino-Korean),एक,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w059,이,i,two (Sino-Korean),दो,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w060,삼,sam,three (Sino-Korean),तीन,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w061,사,sa,four (Sino-Korean),चार,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w062,오,o,five (Sino-Korean),पाँच,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w063,육,yuk,six (Sino-Korean),छह,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w064,칠,chil,seven (Sino-Korean),सात,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w065,팔,pal,eight (Sino-Korean),आठ,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w066,구,gu,nine (Sino-Korean),नौ,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w067,십,sip,ten (Sino-Korean),दस,num,3,"Numbers (Sino-Korean 1–10, native Korean 1–10)",,,,false
+w068,커피,keopi,coffee,कॉफ़ी,n,4,Everyday nouns,,,,false
+w069,차,cha,tea,चाय,n,4,Everyday nouns,,,,false
+w070,우유,uyu,milk,दूध,n,4,Everyday nouns,,,,false
+w071,빵,ppang,bread,ब्रेड,n,4,Everyday nouns,,,,false
+w072,과일,gwail,fruit,फल,n,4,Everyday nouns,,,,false
+w073,사과,sagwa,apple,सेब,n,4,Everyday nouns,,,,false
+w074,책,chaek,book,किताब,n,4,Everyday nouns,,,,false
+w075,컴퓨터,keompyuteo,computer,कंप्यूटर,n,4,Everyday nouns,,,,false
+w076,전화,jeonhwa,phone,फ़ोन,n,4,Everyday nouns,,,,false
+w077,시계,sigye,clock,घड़ी,n,4,Everyday nouns,,,,false
+w078,옷,ot,clothes,कपड़े,n,4,Everyday nouns,,,,false
+w079,신발,sinbal,shoes,जूते,n,4,Everyday nouns,,,,false
+w080,돈,don,money,पैसा,n,4,Everyday nouns,,,,false
+w081,열쇠,yeolsoe,key,चाबी,n,4,Everyday nouns,,,,false
+w082,가방,gabang,bag,बैग,n,4,Everyday nouns,,,,false
+w083,자동차,jadongcha,car,कार,n,4,Everyday nouns,,,,false
+w084,버스,beoseu,bus,बस,n,4,Everyday nouns,,,,false
+w085,기차,gicha,train,ट्रेन,n,4,Everyday nouns,,,,false
+w086,오다,oda,to come,आना,v,5,Core verbs (dictionary form),,,,false
+w087,보다,boda,to see / watch,देखना,v,5,Core verbs (dictionary form),,,,false
+w088,듣다,deutda,to listen,सुनना,v,5,Core verbs (dictionary form),,,,false
+w089,말하다,malhada,to speak,बोलना,v,5,Core verbs (dictionary form),,,,false
+w090,읽다,ikda,to read,पढ़ना,v,5,Core verbs (dictionary form),,,,false
+w091,쓰다,sseuda,to write / use,लिखना / उपयोग करना,v,5,Core verbs (dictionary form),,,,false
+w092,자다,jada,to sleep,सोना,v,5,Core verbs (dictionary form),,,,false
+w093,일어나다,ireonada,to wake up,उठना,v,5,Core verbs (dictionary form),,,,false
+w094,만나다,mannada,to meet,मिलना,v,5,Core verbs (dictionary form),,,,false
+w095,사다,sada,to buy,खरीदना,v,5,Core verbs (dictionary form),,,,false
+w096,팔다,palda,to sell,बेचना,v,5,Core verbs (dictionary form),,,,false
+w097,주다,juda,to give,देना,v,5,Core verbs (dictionary form),,,,false
+w098,받다,batda,to receive,पाना,v,5,Core verbs (dictionary form),,,,false
+w099,만들다,mandeulda,to make,बनाना,v,5,Core verbs (dictionary form),,,,false
+w100,놀다,nolda,to play,खेलना,v,5,Core verbs (dictionary form),,,,false
+w101,공부하다,gongbuhada,to study,पढ़ाई करना,v,5,Core verbs (dictionary form),,,,false
+w102,일하다,ilhada,to work,काम करना,v,5,Core verbs (dictionary form),,,,false
+w103,살다,salda,to live,जीना / रहना,v,5,Core verbs (dictionary form),,,,false
+w104,크다,keuda,to be big,बड़ा होना,adj,6,Adjectives and question words,,,,false
+w105,작다,jakda,to be small,छोटा होना,adj,6,Adjectives and question words,,,,false
+w106,많다,manta,to be many,बहुत होना,adj,6,Adjectives and question words,,,,false
+w107,적다,jeokda,to be few,कम होना,adj,6,Adjectives and question words,,,,false
+w108,높다,nopda,to be high,ऊँचा होना,adj,6,Adjectives and question words,,,,false
+w109,낮다,natda,to be low,नीचा होना,adj,6,Adjectives and question words,,,,false
+w110,길다,gilda,to be long,लंबा होना,adj,6,Adjectives and question words,,,,false
+w111,짧다,jjalda,to be short,छोटा होना (लंबाई),adj,6,Adjectives and question words,,,,false
+w112,빠르다,ppareuda,to be fast,तेज़ होना,adj,6,Adjectives and question words,,,,false
+w113,느리다,neurida,to be slow,धीमा होना,adj,6,Adjectives and question words,,,,false
+w114,새롭다,saeropda,to be new,नया होना,adj,6,Adjectives and question words,,,,false
+w115,어렵다,eoryeopda,to be difficult,कठिन होना,adj,6,Adjectives and question words,,,,false
+w116,쉽다,swipda,to be easy,आसान होना,adj,6,Adjectives and question words,,,,false
+w117,어디,eodi,where,कहाँ,qw,6,Adjectives and question words,,,,false
+w118,언제,eonje,when,कब,qw,6,Adjectives and question words,,,,false
+w119,누구,nugu,who,कौन,qw,6,Adjectives and question words,,,,false
+w120,왜,wae,why,क्यों,qw,6,Adjectives and question words,,,,false
