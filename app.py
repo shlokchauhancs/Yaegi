@@ -3,11 +3,21 @@ import streamlit as st
 
 from core.auth import AuthError, login
 from core.services import get_store
+from core.ui import inject_theme
 
 st.set_page_config(page_title="Yaegi", layout="centered")
+inject_theme()
 
 if "user" not in st.session_state:
-    st.title("Yaegi — Korean from Hindi")
+    st.markdown(
+        """
+        <div class="hero">
+          <div class="hero-title">Yaegi</div>
+          <div class="hero-sub">Korean, from Hindi · 여기 means "here"</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
     st.caption(
         "Nickname + 4-digit PIN. First visit creates the account. "
         "Use a throwaway nickname and a PIN you use nowhere else."

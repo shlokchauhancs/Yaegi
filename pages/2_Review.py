@@ -11,12 +11,14 @@ from core.content import load_words
 from core.scheduler import build_queue
 from core.services import flush_progress, get_store
 from core.srs import CardState, update
+from core.ui import inject_theme
 
 if "user" not in st.session_state:
     st.switch_page("app.py")
     st.stop()
 
 st.set_page_config(page_title="Yaegi — Review", layout="centered")
+inject_theme()
 
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "words.csv"
 
@@ -43,7 +45,6 @@ if "progress" not in st.session_state:
 if "requeued" not in st.session_state:
     st.session_state["requeued"] = set()
 
-# Flush any dirty data left from a previous page (page-change flush)
 if st.session_state.get("dirty") or st.session_state.get("log_buffer"):
     flush_progress()
 
@@ -77,7 +78,7 @@ if not user.hangul_passed and not queue:
     st.stop()
 
 if not queue:
-    flush_progress()  # save any stragglers on session end
+    flush_progress()
     st.success("Done for today.")
     future = [
         s.due for s in st.session_state["progress"].values()
@@ -96,27 +97,50 @@ card = words_by_id[card_id]
 state = st.session_state["progress"].get(card_id)
 is_new = state is None
 
-# --- card front ----------------------------------------------------------
+# --- 3D flip card --------------------------------------------------------
+
+revealed_key = f"revealed_{card_id}"
+flipped = bool(st.session_state.get(revealed_key))
+flip_cls = "flipped" if flipped else ""
+
+if flipped:
+    warn = ""
+    if not card.verified:
+        warn = '<div class="flip-warn">⚠ Unverified — not yet checked</div>'
+    back_html = f"""
+      <div class="flip-card-face flip-card-back">
+        <div class="flip-label">Meaning</div>
+        <div class="flip-answer-rom">{card.romanization}</div>
+        <div class="flip-answer-eng">{card.english}</div>
+        <div class="flip-answer-hindi">{card.hindi}</div>
+        {warn}
+      </div>
+    """
+else:
+    back_html = '<div class="flip-card-face flip-card-back"></div>'
 
 st.markdown(
-    f"<div style='font-size:64px; text-align:center; margin:48px 0'>{card.korean}</div>",
+    f"""
+    <div class="flip-card">
+      <div class="flip-card-inner {flip_cls}">
+        <div class="flip-card-face flip-card-front">
+          <div class="flip-label">Korean</div>
+          <div class="hangul-big">{card.korean}</div>
+        </div>
+        {back_html}
+      </div>
+    </div>
+    """,
     unsafe_allow_html=True,
 )
 
-revealed_key = f"revealed_{card_id}"
-if not st.session_state.get(revealed_key):
+if not flipped:
     if st.button("Reveal", type="primary", use_container_width=True):
         st.session_state[revealed_key] = True
         st.rerun()
     st.stop()
 
-# --- revealed ------------------------------------------------------------
-
-st.markdown(f"**{card.romanization}** — {card.english}")
-st.markdown(f"हिन्दी: **{card.hindi}**")
-
-if not card.verified:
-    st.warning("⚠ Unverified — not yet checked by a teacher or dictionary.")
+# --- rating --------------------------------------------------------------
 
 st.markdown("### Rate your recall")
 cols = st.columns(4)

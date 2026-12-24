@@ -10,12 +10,14 @@ from core.config import today_ist
 from core.content import load_words
 from core.services import flush_progress, get_store
 from core.stats import compute_streak
+from core.ui import inject_theme
 
 if "user" not in st.session_state:
     st.switch_page("app.py")
     st.stop()
 
 st.set_page_config(page_title="Yaegi — Progress", layout="centered")
+inject_theme()
 
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "words.csv"
 
@@ -25,7 +27,6 @@ def _load_words():
     return load_words(DATA_PATH)
 
 
-# Flush anything the Review page may have left dirty, then read fresh state.
 flush_progress()
 
 user = st.session_state["user"]
@@ -62,10 +63,25 @@ streak = compute_streak(log_dates, today)
 
 st.title("Progress")
 
-c1, c2, c3 = st.columns(3)
-c1.metric("Cards learned", len(progress))
-c2.metric("Reviews today", reviews_today)
-c3.metric("Streak (days)", streak)
+st.markdown(
+    f"""
+    <div class="metric-grid">
+      <div class="metric-tile">
+        <div class="metric-value">{len(progress)}</div>
+        <div class="metric-label">Cards learned</div>
+      </div>
+      <div class="metric-tile">
+        <div class="metric-value">{reviews_today}</div>
+        <div class="metric-label">Reviews today</div>
+      </div>
+      <div class="metric-tile">
+        <div class="metric-value">{streak}</div>
+        <div class="metric-label">Streak (days)</div>
+      </div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 st.divider()
 
