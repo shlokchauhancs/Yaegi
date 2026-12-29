@@ -1,0 +1,22 @@
+{
+  "id": "ex01",
+  "title": "SOV word order — fill in the verb",
+  "note_id": "g01",
+  "questions": [
+    {
+      "prompt": "저는 밥을 ___ (to eat)",
+      "answer": "먹어요",
+      "hint": "polite present of 먹다"
+    },
+    {
+      "prompt": "친구가 물을 ___ (to drink)",
+      "answer": "마셔요",
+      "hint": "polite present of 마시다"
+    },
+    {
+      "prompt": "학생은 책을 ___ (to read)",
+      "answer": "읽어요",
+      "hint": "polite present of 읽다"
+    }
+  ]
+}

@@ -35,14 +35,14 @@ if "user" not in st.session_state:
             st.error(str(e))
         else:
             st.session_state["user"] = user
-            st.switch_page("pages/1_Hangul.py")
+            st.switch_page("pages/0_Today.py")
     st.stop()
 
 user = st.session_state["user"]
 st.title("Yaegi")
 st.success(f"Signed in as {user.user_id}")
-if st.button("Continue to Hangul →"):
-    st.switch_page("pages/1_Hangul.py")
+if st.button("Continue to Today →"):
+    st.switch_page("pages/0_Today.py")
 if st.button("Sign out"):
     del st.session_state["user"]
     st.rerun()
