@@ -81,4 +81,4 @@ if submitted:
     if pct >= 60:
         st.success(f"TOPIK {mock.get('level', 'I')} equivalent: pass")
     else:
-        st.warning("Below TOPIK pass threshold — review the words and grammar in this test.")   
+        st.warning("Below TOPIK pass threshold — review the words and grammar in this test.")

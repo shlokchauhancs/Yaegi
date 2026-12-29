@@ -1,0 +1,57 @@
+{
+  "id": "mock01",
+  "title": "TOPIK I — Vocabulary, Unit 1 & 4",
+  "level": "I",
+  "questions": [
+    {
+      "prompt": "안녕하세요 — what does this mean?",
+      "options": ["hello", "goodbye", "thank you", "sorry"],
+      "answer": "hello"
+    },
+    {
+      "prompt": "감사합니다 — what does this mean?",
+      "options": ["sorry", "hello", "thank you", "yes"],
+      "answer": "thank you"
+    },
+    {
+      "prompt": "물 — what does this mean?",
+      "options": ["fire", "water", "rice", "bread"],
+      "answer": "water"
+    },
+    {
+      "prompt": "밥 — what does this mean?",
+      "options": ["rice", "water", "bread", "milk"],
+      "answer": "rice"
+    },
+    {
+      "prompt": "네 — what does this mean?",
+      "options": ["no", "yes", "sorry", "hello"],
+      "answer": "yes"
+    },
+    {
+      "prompt": "아니요 — what does this mean?",
+      "options": ["yes", "no", "thank you", "welcome"],
+      "answer": "no"
+    },
+    {
+      "prompt": "저 — what does this mean?",
+      "options": ["I (humble)", "you", "they", "we"],
+      "answer": "I (humble)"
+    },
+    {
+      "prompt": "사람 — what does this mean?",
+      "options": ["house", "person", "friend", "family"],
+      "answer": "person"
+    },
+    {
+      "prompt": "집 — what does this mean?",
+      "options": ["person", "house", "school", "hospital"],
+      "answer": "house"
+    },
+    {
+      "prompt": "한국어를 ___ . (I study Korean.)",
+      "options": ["공부해요", "먹어요", "가요", "봐요"],
+      "answer": "공부해요"
+    }
+  ]
+}
