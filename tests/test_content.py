@@ -33,7 +33,7 @@ def _write(tmp_path, rows, columns=WORD_COLUMNS, name="words.csv"):
 def test_real_words_load():
     words = load_words(WORDS_CSV)
     assert len(words) >= 12
-    assert {w.unit for w in words} == {1, 2, 3, 4, 5, 6}
+    assert {w.unit for w in words} == {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
     assert all(isinstance(w.unit, int) for w in words)
     assert all(w.verified is False for w in words)
 
@@ -80,8 +80,8 @@ def test_empty_hindi_raises(tmp_path):
 
 
 def test_unit_out_of_range_raises(tmp_path):
-    p = _write(tmp_path, [_word(unit="7")])
-    with pytest.raises(ValueError, match="unit must be 1-6"):
+    p = _write(tmp_path, [_word(unit="11")])
+    with pytest.raises(ValueError, match="unit must be 1-10"):
         load_words(p)
 
 

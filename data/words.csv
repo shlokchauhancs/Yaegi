@@ -119,3 +119,54 @@ w117,어디,eodi,where,कहाँ,qw,6,Adjectives and question words,,,,false
 w118,언제,eonje,when,कब,qw,6,Adjectives and question words,,,,false
 w119,누구,nugu,who,कौन,qw,6,Adjectives and question words,,,,false
 w120,왜,wae,why,क्यों,qw,6,Adjectives and question words,,,,false
+
+w121,어제,eoje,yesterday,कल (बीता हुआ),n,7,Time words,,,,false
+w122,오늘,oneul,today,आज,n,7,Time words,,,,false
+w123,내일,naeil,tomorrow,कल (आने वाला),n,7,Time words,,,,false
+w124,아침,achim,morning,सुबह,n,7,Time words,,,,false
+w125,점심,jeomsim,lunch,दोपहर का खाना,n,7,Time words,,,,false
+w126,저녁,jeonyeok,evening,शाम,n,7,Time words,,,,false
+w127,밤,bam,night,रात,n,7,Time words,,,,false
+w128,시,si,o'clock / hour,बजे / घंटा,n,7,Time words,,,,false
+w129,분,bun,minute,मिनट,n,7,Time words,,,,false
+w130,시간,sigan,time,समय,n,7,Time words,,,,false
+w131,날,nal,day,दिन,n,7,Time words,,,,false
+w132,주,ju,week,हफ़्ता,n,7,Time words,,,,false
+w133,달,dal,month,महीना,n,7,Time words,,,,false
+w134,년,nyeon,year,साल,n,7,Time words,,,,false
+w135,지금,jigeum,now,अभी,adv,7,Time words,,,,false
+w136,있다,itda,to exist / to have,होना (उपलब्ध),v,8,Essential verbs II,,,,false
+w137,없다,eopda,to not exist / to not have,नहीं होना,v,8,Essential verbs II,,,,false
+w138,하다,hada,to do,करना,v,8,Essential verbs II,,,,false
+w139,알다,alda,to know,जानना,v,8,Essential verbs II,,,,false
+w140,모르다,moreuda,to not know,न जानना,v,8,Essential verbs II,,,,false
+w141,좋아하다,johahada,to like,पसंद करना,v,8,Essential verbs II,,,,false
+w142,싫어하다,sireohada,to dislike,नापसंद करना,v,8,Essential verbs II,,,,false
+w143,시작하다,sijakhada,to start,शुरू करना,v,8,Essential verbs II,,,,false
+w144,끝나다,keunnada,to end,खत्म होना,v,8,Essential verbs II,,,,false
+w145,기다리다,gidarida,to wait,इंतज़ार करना,v,8,Essential verbs II,,,,false
+w146,찾다,chatda,to find / look for,ढूँढना,v,8,Essential verbs II,,,,false
+w147,앉다,anda,to sit,बैठना,v,8,Essential verbs II,,,,false
+w148,서다,seoda,to stand,खड़े होना,v,8,Essential verbs II,,,,false
+w149,걷다,geotda,to walk,चलना,v,8,Essential verbs II,,,,false
+w150,타다,tada,to ride,सवारी करना,v,8,Essential verbs II,,,,false
+w151,매우,maeu,very,बहुत ज़्यादा,adv,9,Common adverbs,,,,false
+w152,너무,neomu,too much,बहुत ज़्यादा,adv,9,Common adverbs,,,,false
+w153,많이,mani,many / much,बहुत सारा,adv,9,Common adverbs,,,,false
+w154,조금,jogeum,a little,थोड़ा,adv,9,Common adverbs,,,,false
+w155,자주,jaju,often,अक्सर,adv,9,Common adverbs,,,,false
+w156,가끔,gakkeum,sometimes,कभी-कभी,adv,9,Common adverbs,,,,false
+w157,항상,hangsang,always,हमेशा,adv,9,Common adverbs,,,,false
+w158,다시,dasi,again,फिर से,adv,9,Common adverbs,,,,false
+w159,함께,hamkke,together,साथ में,adv,9,Common adverbs,,,,false
+w160,혼자,honja,alone,अकेले,adv,9,Common adverbs,,,,false
+w161,위,wi,top / above,ऊपर,n,10,Positions and places,,,,false
+w162,아래,arae,bottom / below,नीचे,n,10,Positions and places,,,,false
+w163,앞,ap,front,आगे,n,10,Positions and places,,,,false
+w164,뒤,dwi,back / behind,पीछे,n,10,Positions and places,,,,false
+w165,옆,yeop,side / next to,बगल में,n,10,Positions and places,,,,false
+w166,안,an,inside,अंदर,n,10,Positions and places,,,,false
+w167,밖,bak,outside,बाहर,n,10,Positions and places,,,,false
+w168,여기,yeogi,here,यहाँ,pron,10,Positions and places,,,,false
+w169,거기,geogi,there,वहाँ,pron,10,Positions and places,,,,false
+w170,저기,jeogi,over there,वहाँ (दूर),pron,10,Positions and places,,,,false

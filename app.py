@@ -46,3 +46,4 @@ if st.button("Continue to Today →"):
 if st.button("Sign out"):
     del st.session_state["user"]
     st.rerun()
+    

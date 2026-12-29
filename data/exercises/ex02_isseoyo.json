@@ -1,0 +1,27 @@
+{
+  "id": "ex02",
+  "title": "있어요 / 없어요 — fill in the blank",
+  "note_id": "g04",
+  "questions": [
+    {
+      "prompt": "시간이 ___? (Do you have time?)",
+      "answer": "있어요",
+      "hint": "polite form of 있다 = 'to have'"
+    },
+    {
+      "prompt": "돈이 ___. (I don't have money.)",
+      "answer": "없어요",
+      "hint": "polite form of 없다 = 'to not have'"
+    },
+    {
+      "prompt": "물이 ___. (There is water.)",
+      "answer": "있어요",
+      "hint": "there is / exists"
+    },
+    {
+      "prompt": "친구가 ___. (I don't have a friend.)",
+      "answer": "없어요",
+      "hint": "doesn't exist"
+    }
+  ]
+}

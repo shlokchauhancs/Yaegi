@@ -15,7 +15,7 @@ HANGUL_COLUMNS=[
 ]
 POS_CODES= {"n", "v", "adj", "num", "pron", "adv", "qw", "expr"}
 HANGUL_TYPES= {"consonant", "double", "vowel", "compound", "batchim"}
-UNITS=range(1,7)
+UNITS=range(1,11)
 
 @dataclass(frozen=True)
 class word:
@@ -102,7 +102,7 @@ def load_words(path="data/words.csv") -> list[word]:
     unit = pd.to_numeric(df["unit"], errors="coerce")
     bad_unit = df[unit.isna() | ~unit.isin(list(UNITS))]
     if len(bad_unit):
-        raise ValueError(f"words: unit must be 1-6, got {list(bad_unit['id'])}")
+        raise ValueError(f"words: unit must be 1-10, got {list(bad_unit['id'])}")
 
     bad_pos = df[~df["pos"].isin(POS_CODES)]
     if len(bad_pos):
